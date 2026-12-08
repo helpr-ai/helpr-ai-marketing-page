@@ -85,15 +85,20 @@
     <!-- F07/F08: cijferrij uitgezet tot nieuwe cijfers geleverd worden. Flip SHOW_STATS = true wanneer de cijfers en bijbehorende locale-keys weer kloppen. -->
     <section class="bg-white border-y border-warm-border py-14 lg:py-16">
       <div class="mx-auto max-w-7xl px-6 lg:px-8 flex flex-col gap-10">
-        <div class="flex flex-wrap items-center gap-x-14 gap-y-8">
-          <img src="/images/blog/enexis_logo.svg" alt="Enexis" class="h-9 w-auto opacity-90" />
-          <img src="~/assets/images/logos/busker_logo.svg" alt="Busker BV" class="h-7 w-auto opacity-90" />
-          <div class="bg-warm-ink rounded-lg px-4 py-2.5">
-            <img src="~/assets/images/logos/hoolwerfheiwerken_logo.svg" alt="Hoolwerf Heiwerken" class="h-7 w-auto" />
+        <div class="overflow-hidden marquee-mask">
+          <div class="marquee-track flex items-center gap-x-14">
+            <template v-for="dup in 2" :key="dup">
+              <img src="/images/blog/enexis_logo.svg" alt="Enexis" class="h-9 w-auto opacity-90 flex-shrink-0" :aria-hidden="dup === 2" />
+              <img src="~/assets/images/logos/busker_logo.svg" alt="Busker BV" class="h-7 w-auto opacity-90 flex-shrink-0" :aria-hidden="dup === 2" />
+              <div class="bg-warm-ink rounded-lg px-4 py-2.5 flex-shrink-0" :aria-hidden="dup === 2">
+                <img src="~/assets/images/logos/hoolwerfheiwerken_logo.svg" alt="Hoolwerf Heiwerken" class="h-7 w-auto" />
+              </div>
+              <img src="~/assets/images/logos/certificeringsadvies_nederland_logo.svg" alt="Certificeringsadvies Nederland" class="h-9 w-auto opacity-90 flex-shrink-0" :aria-hidden="dup === 2" />
+              <img src="~/assets/images/logos/coning_logo.png" alt="Coning Adviesgroep" class="h-9 w-auto opacity-90 flex-shrink-0" :aria-hidden="dup === 2" />
+              <img src="~/assets/images/logos/vink_logo.svg" alt="Vink" class="h-9 w-auto opacity-90 flex-shrink-0" :aria-hidden="dup === 2" />
+              <img src="~/assets/images/logos/hse_adviseur_logo.png" alt="HSE Adviseur" class="h-9 w-auto opacity-90 flex-shrink-0" :aria-hidden="dup === 2" />
+            </template>
           </div>
-          <img src="~/assets/images/logos/certificeringsadvies_nederland_logo.svg" alt="Certificeringsadvies Nederland" class="h-9 w-auto opacity-90" />
-          <img src="~/assets/images/logos/coning_logo.png" alt="Coning Adviesgroep" class="h-9 w-auto opacity-90" />
-          <img src="~/assets/images/logos/vink_logo.svg" alt="Vink" class="h-9 w-auto opacity-90" />
         </div>
         <template v-if="SHOW_STATS">
           <div class="h-px bg-warm-border"></div>

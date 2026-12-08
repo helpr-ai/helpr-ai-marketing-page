@@ -70,6 +70,9 @@
             <img src="~/assets/images/logos/certificeringsadvies_nederland_logo.svg" alt="Certificeringsadvies Nederland" class="h-10 w-auto opacity-70 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
           </a>
           <img src="~/assets/images/logos/vink_logo.svg" alt="Vink" class="h-10 w-auto opacity-70 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
+          <a href="https://hseadviseur.nl/" target="_blank" rel="noopener noreferrer" aria-label="HSE Adviseur">
+            <img src="~/assets/images/logos/hse_adviseur_logo.png" alt="HSE Adviseur" class="h-10 w-auto opacity-70 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
+          </a>
         </div>
       </div>
     </section>
