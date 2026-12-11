@@ -129,6 +129,56 @@
       </div>
     </section>
 
+    <!-- CASE: VINK -->
+    <section class="py-24 lg:py-28 bg-warm-bg">
+      <div class="mx-auto max-w-6xl px-6 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-14 items-start">
+        <div class="flex flex-col gap-5">
+          <p class="text-sm font-semibold uppercase tracking-wider text-navy-500">{{ $t('rie.case.eyebrow') }}</p>
+          <h2 class="font-display text-3xl lg:text-5xl text-warm-ink font-bold leading-tight">
+            {{ $t('rie.case.title') }}
+          </h2>
+          <p class="text-lg text-warm-ink/75 leading-relaxed">{{ $t('rie.case.body') }}</p>
+
+          <div class="flex flex-col gap-3 mt-2">
+            <p class="font-bold text-warm-ink">{{ $t('rie.case.resultsLabel') }}</p>
+            <ul class="flex flex-col gap-3 text-warm-ink/80">
+              <li v-for="r in ['r1','r2','r3','r4']" :key="r" class="flex gap-3">
+                <span class="text-navy-500 font-bold flex-shrink-0">—</span>
+                <span>{{ $t(`rie.case.${r}`) }}</span>
+              </li>
+            </ul>
+          </div>
+
+          <NuxtLink
+            :to="localePath({ name: 'blog-vink-microtherm-rie-werkvloer' as any })"
+            class="inline-flex items-center text-navy-500 font-semibold hover:text-navy-600 mt-2 w-fit"
+          >
+            {{ $t('rie.case.cta') }} →
+          </NuxtLink>
+        </div>
+
+        <div class="flex flex-col gap-4">
+          <figure class="bg-white border border-warm-border rounded-2xl p-8 flex flex-col gap-4">
+            <blockquote class="font-display text-xl lg:text-2xl text-warm-ink font-semibold leading-snug">{{ $t('rie.case.quote') }}</blockquote>
+            <figcaption class="flex items-center gap-4 text-sm text-warm-gray">
+              <img src="~/assets/images/logos/vink_logo.svg" alt="Vink Kunststoffen" class="h-8 w-auto" />
+              <span>{{ $t('rie.case.quoteCite') }}</span>
+            </figcaption>
+          </figure>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-white border border-warm-border rounded-2xl p-6 flex flex-col gap-1.5">
+              <span class="font-display text-3xl lg:text-4xl text-navy-500 font-bold leading-none">{{ $t('rie.case.stat1Value') }}</span>
+              <span class="text-sm text-warm-ink/75">{{ $t('rie.case.stat1Label') }}</span>
+            </div>
+            <div class="bg-white border border-warm-border rounded-2xl p-6 flex flex-col gap-1.5">
+              <span class="font-display text-3xl lg:text-4xl text-navy-500 font-bold leading-none">{{ $t('rie.case.stat2Value') }}</span>
+              <span class="text-sm text-warm-ink/75">{{ $t('rie.case.stat2Label') }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- CTA FORM -->
     <section id="cta" class="py-24 lg:py-28 bg-navy-500 text-white scroll-mt-24">
       <div class="mx-auto max-w-6xl px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-start">
