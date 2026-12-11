@@ -23,7 +23,9 @@ export default defineNuxtConfig({
         '/nl/blog/verbeterdag-ai-interviews',
         '/en/blog/verbeterdag-ai-interviews',
         '/nl/blog/enexis-safety-culture-ladder',
-        '/en/blog/enexis-safety-culture-ladder'
+        '/en/blog/enexis-safety-culture-ladder',
+        '/nl/blog/vink-microtherm-rie-werkvloer',
+        '/en/blog/vink-microtherm-rie-werkvloer'
       ]
     }
   },
@@ -106,6 +108,10 @@ export default defineNuxtConfig({
       'blog-enexis-safety-culture-ladder': {
         nl: '/blog/enexis-safety-culture-ladder',
         en: '/blog/enexis-safety-culture-ladder'
+      },
+      'blog-vink-microtherm-rie-werkvloer': {
+        nl: '/blog/vink-microtherm-rie-werkvloer',
+        en: '/blog/vink-microtherm-rie-werkvloer'
       }
     }
   },

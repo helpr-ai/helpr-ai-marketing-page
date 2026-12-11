@@ -14,6 +14,18 @@ export type BlogPost = {
 
 const posts: BlogPost[] = [
   {
+    slug: 'vink-microtherm-rie-werkvloer',
+    title: "Vink Kunststoffen pakt RI&E's radicaal anders aan: de werkvloer aan het woord",
+    subtitle: "Bij Microtherm in Oudkarspel deed Vink de eerste RI&E met AI-interviews. Erik Duis, Kevin Visser en arbokerndeskundige Rob Snippe over wat dat opleverde.",
+    date: '2026-12-11',
+    dateDisplay: '11 december 2026',
+    readTime: '6 min lezen',
+    excerpt: "Hoe Vink Kunststoffen bij Microtherm de werkvloer centraal zette in de RI&E. Binnen twee maanden na de kick-off lag een rapport dat de kerndeskundige akkoord gaf — op punten beter dan de gangbare branche-RI&E's.",
+    tag: 'Case · Vink Kunststoffen',
+    heroImage: '/images/blog/microtherm_logo.jpg',
+    heroImageAlt: 'De wand bij Microtherm in Oudkarspel, met het logo "Een Vink bedrijf"'
+  },
+  {
     slug: 'enexis-safety-culture-ladder',
     title: 'Enexis versterkt de interne audits voor de Safety Culture Ladder met Helpr.ai',
     subtitle: 'Binnen twee tot drie weken per vestiging een representatief beeld van de veiligheidscultuur, breed én diepgaand.',
