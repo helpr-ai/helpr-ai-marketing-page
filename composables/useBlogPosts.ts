@@ -20,7 +20,7 @@ const posts: BlogPost[] = [
     date: '2026-12-11',
     dateDisplay: '11 december 2026',
     readTime: '6 min lezen',
-    excerpt: "Hoe Vink Kunststoffen bij Microtherm de werkvloer centraal zette in de RI&E. Binnen twee maanden na de kick-off lag een rapport dat de kerndeskundige akkoord gaf — op punten beter dan de gangbare branche-RI&E's.",
+    excerpt: "Hoe Vink Kunststoffen bij Microtherm de werkvloer centraal zette in de RI&E. Op 8 december lag de RI&E klaar voor de externe toetsing — en volgens de kerndeskundige op verschillende punten beter dan de gangbare branche-RI&E's.",
     tag: 'Case · Vink Kunststoffen',
     heroImage: '/images/blog/microtherm_logo.jpg',
     heroImageAlt: 'De wand bij Microtherm in Oudkarspel, met het logo "Een Vink bedrijf"'
